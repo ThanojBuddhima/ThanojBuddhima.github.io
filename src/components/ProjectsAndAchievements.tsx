@@ -129,6 +129,14 @@ const initialItems: ProjectItem[] = [
 
 export function ProjectsAndAchievements() {
   const [items] = useState<ProjectItem[]>(initialItems);
+  const [showAllAchievements, setShowAllAchievements] = useState(false);
+
+  const getInitialVisibilityClass = (index: number) => {
+    if (index >= 6) return 'hidden';
+    if (index >= 4) return 'hidden lg:flex';
+    if (index >= 2) return 'hidden md:flex';
+    return '';
+  };
 
   return (
     <section id="projects-achievements" className="py-24 bg-background">
@@ -160,7 +168,9 @@ export function ProjectsAndAchievements() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: index * 0.1 }}
-              className="group flex flex-col bg-card rounded-none border border-border overflow-hidden hover:border-[#FF6B35]/50 hover:shadow-lg hover:shadow-[#FF6B35]/5 transition-all duration-300"
+              className={`group flex flex-col bg-card rounded-none border border-border overflow-hidden hover:border-[#FF6B35]/50 hover:shadow-lg hover:shadow-[#FF6B35]/5 transition-all duration-300 ${
+                showAllAchievements ? '' : getInitialVisibilityClass(index)
+              }`}
             >
               {/* Image Container */}
               {item.images.length > 0 && (
@@ -224,6 +234,18 @@ export function ProjectsAndAchievements() {
             </motion.div>
           ))}
         </div>
+        {items.length > 6 && (
+          <div className="mt-10 flex justify-center">
+            <button
+              type="button"
+              onClick={() => setShowAllAchievements((showAll) => !showAll)}
+              aria-expanded={showAllAchievements}
+              className="px-8 py-3 bg-transparent border border-foreground text-foreground rounded-none font-medium hover:bg-foreground hover:text-background transition-colors"
+            >
+              {showAllAchievements ? 'See less' : 'See more Achievements'}
+            </button>
+          </div>
+        )}
       </div>
     </section>
   );

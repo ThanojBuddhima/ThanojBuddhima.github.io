@@ -18,9 +18,9 @@ export function Header({ isDarkMode, toggleDarkMode }: HeaderProps) {
     { label: 'Experience', id: 'experience' },
     { label: 'Skills', id: 'skills' },
     { label: 'Projects', id: 'projects' },
+    { label: 'Achievements', id: 'projects-achievements' },
     { label: 'Certifications', id: 'certifications' },
     { label: 'Articles', id: 'articles' },
-    { label: 'Achievements', id: 'projects-achievements' },
     { label: 'Contact', id: 'contact' },
   ];
 
@@ -114,7 +114,7 @@ export function Header({ isDarkMode, toggleDarkMode }: HeaderProps) {
             exit={{ opacity: 0, height: 0 }}
             className="xl:hidden bg-background border-b border-border overflow-hidden"
           >
-            <div className="flex flex-col px-6 py-4 space-y-4 items-end">
+            <div className="flex flex-col px-6 py-4 space-y-4 items-center">
               {navLinks.map((link) => (
                 <button
                   key={link.label}
@@ -122,7 +122,7 @@ export function Header({ isDarkMode, toggleDarkMode }: HeaderProps) {
                     setIsMobileMenuOpen(false);
                     setTimeout(() => scrollToSection(link.id), 100);
                   }}
-                  className={`text-right font-medium text-lg transition-colors ${
+                  className={`text-center font-medium text-lg transition-colors ${
                     activeSection === link.id
                       ? 'text-[#FF6B35]'
                       : 'text-foreground hover:text-[#FF6B35]'

@@ -67,9 +67,9 @@ export default function App() {
         <Experience />
         <Skills />
         <Projects />
+        <ProjectsAndAchievements />
         <Certifications />
         <Articles />
-        <ProjectsAndAchievements />
         <Contact />
         <Footer />
 
