@@ -7,6 +7,7 @@ export interface ProjectItem {
   name: string;
   shortDescription: string;
   githubUrl: string;
+  linkedinUrl?: string;
   images: string[];
   type: 'project' | 'achievement';
   teamName?: string;
@@ -14,19 +15,42 @@ export interface ProjectItem {
 
 const initialItems: ProjectItem[] = [
   {
+    id: 'quantage-champions',
+    name: 'Champions - QuantAdge 1.0',
+    shortDescription: "Centre for Mathematical Modeling, Department of Mathematics, University of Colombo | Nov 2026",
+    githubUrl: '',
+    linkedinUrl: 'https://www.linkedin.com/posts/gmora-solutions_quantadge-champions-teamgmora-activity-7528661298465722368-JCCc?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdSGlQB-TrKBhmgdsPs-4PsDlrlkEBWhZQ',
+    images: ['/achievements/quantage.avif'],
+    type: 'achievement',
+    teamName: 'Gmora',
+  },
+  {
+    id: 'cipherhunt-champions',
+    name: 'Champions - CipherHunt\'26',
+    shortDescription: "ISACA Student Group, University of Kelaniya | Nov 2026",
+    githubUrl: '',
+    linkedinUrl: 'https://www.linkedin.com/posts/gmora-solutions_teamgmora-cipherhunt26-champions-activity-7531971466582667264-oHSi?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdSGlQB-TrKBhmgdsPs-4PsDlrlkEBWhZQ',
+    images: ['/achievements/cipherhunt.avif'],
+    type: 'achievement',
+    teamName: 'Gmora',
+  },
+  {
     id: 'ai-challenge-champions',
     name: 'Champions - AI Challenge Sri Lanka',
     shortDescription: "IEEE Young Professionals Sri Lanka | Aug 2026",
     githubUrl: 'https://github.com/ThanojBuddhima/SuwaPath',
+    linkedinUrl: 'https://www.linkedin.com/posts/gmora-solutions_teamgmora-champions-aichallengesrilanka2026-activity-7507018592740294656-Y51n?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdSGlQB-TrKBhmgdsPs-4PsDlrlkEBWhZQ',
     images: ['/achievements/aichallenge.avif'],
     type: 'achievement',
     teamName: 'Gmora',
   },
+
   {
     id: 'innovatex-champions',
     name: 'Champions - InnovateX',
     shortDescription: "Zebra Technologies | Oct 2025",
     githubUrl: '',
+    linkedinUrl: 'https://www.linkedin.com/posts/gmora-solutions_hackathon-machinelearning-zebratechnologies-activity-7420035180171636736-5tok?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdSGlQB-TrKBhmgdsPs-4PsDlrlkEBWhZQ',
     images: ['/achievements/innovatex.avif'],
     type: 'achievement',
     teamName: 'Gmora',
@@ -36,6 +60,7 @@ const initialItems: ProjectItem[] = [
     name: 'Champions - OctWave 2.0',
     shortDescription: "IEEE Student Branch, University of Moratuwa | Oct 2025",
     githubUrl: '',
+    linkedinUrl: 'https://lnkd.in/p/gWG8DM7m',
     images: ['/achievements/octwave.avif'],
     type: 'achievement',
     teamName: 'MetaMind',
@@ -45,6 +70,7 @@ const initialItems: ProjectItem[] = [
     name: 'Champions - BitCode v6.0',
     shortDescription: "Rajarata University of Sri Lanka | May 2026",
     githubUrl: '',
+    linkedinUrl: 'https://www.linkedin.com/posts/gmora-solutions_teamgmora-champions-hackathon-activity-7464689243378946048-rgy5?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdSGlQB-TrKBhmgdsPs-4PsDlrlkEBWhZQ',
     images: ['/achievements/bitcode.avif'],
     type: 'achievement',
     teamName: 'Gmora',
@@ -54,6 +80,7 @@ const initialItems: ProjectItem[] = [
     name: '1st Runner-up - HackElite 2.0',
     shortDescription: "IEEE WIE Student Branch, University of Moratuwa | Sep 2025",
     githubUrl: 'https://github.com/ThanojBuddhima/hacklite.git',
+    linkedinUrl: 'https://lnkd.in/p/g4B_MGv6',
     images: ['/achievements/hackelite.avif'],
     type: 'achievement',
     teamName: 'MetaMind',
@@ -63,6 +90,7 @@ const initialItems: ProjectItem[] = [
     name: '2nd Runner-up - AlgoArena',
     shortDescription: "Leo Club, University of Sri Jayewardenepura | Jan 2026",
     githubUrl: '',
+    linkedinUrl: 'https://www.linkedin.com/posts/gmora-solutions_algoarena2025-leoconnect-teamgmora-activity-7416097343462092800-NS0D?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdSGlQB-TrKBhmgdsPs-4PsDlrlkEBWhZQ',
     images: ['/achievements/algoarena.avif'],
     type: 'achievement',
     teamName: 'Gmora',
@@ -72,6 +100,7 @@ const initialItems: ProjectItem[] = [
     name: '2nd Runner-up - CodeSplash',
     shortDescription: "Computer Science Students' Association, University of Kelaniya",
     githubUrl: '',
+    linkedinUrl: 'https://www.linkedin.com/posts/gmora-solutions_teamgmora-codesplash-agenticai-activity-7513246898061807617-1YtO?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdSGlQB-TrKBhmgdsPs-4PsDlrlkEBWhZQ',
     images: ['/achievements/codesplash.avif'],
     type: 'achievement',
     teamName: 'Gmora',
@@ -81,6 +110,7 @@ const initialItems: ProjectItem[] = [
     name: '1st Runner-up - Cre8X',
     shortDescription: "BCS Student Chapter, Kotelawala Defence University",
     githubUrl: '',
+    linkedinUrl: 'https://www.linkedin.com/posts/gmora-solutions_teamgmora-cre8x-uiuxdesign-activity-7517789241242972160-Fgce?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdSGlQB-TrKBhmgdsPs-4PsDlrlkEBWhZQ',
     images: ['/achievements/cre8x.avif'],
     type: 'achievement',
     teamName: 'Gmora',
@@ -90,6 +120,7 @@ const initialItems: ProjectItem[] = [
     name: '2nd Runner-up - IgnitX by HUTCH',
     shortDescription: "HUTCH Sri Lanka",
     githubUrl: '',
+    linkedinUrl: 'https://www.linkedin.com/posts/gmora-solutions_gmora-ignitex-hutch-activity-7515361267449266176-vMfh?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdSGlQB-TrKBhmgdsPs-4PsDlrlkEBWhZQ',
     images: ['/achievements/ignitx.avif'],
     type: 'achievement',
     teamName: 'Gmora',
@@ -167,6 +198,28 @@ export function ProjectsAndAchievements() {
                 <p className="text-sm text-muted-foreground leading-relaxed flex-1 whitespace-pre-wrap">
                   {item.shortDescription}
                 </p>
+
+                {item.linkedinUrl ? (
+                  <a
+                    href={item.linkedinUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-5 inline-flex w-fit items-center gap-2 border border-border px-4 py-2 text-sm font-medium text-foreground hover:border-[#FF6B35] hover:text-[#FF6B35] transition-colors"
+                  >
+                    More details
+                    <ExternalLink size={16} />
+                  </a>
+                ) : (
+                  <button
+                    type="button"
+                    disabled
+                    className="mt-5 inline-flex w-fit items-center gap-2 border border-border px-4 py-2 text-sm font-medium text-muted-foreground opacity-60 cursor-not-allowed"
+                    title="Add a LinkedIn post URL to enable this link"
+                  >
+                    More details
+                    <ExternalLink size={16} />
+                  </button>
+                )}
               </div>
             </motion.div>
           ))}
