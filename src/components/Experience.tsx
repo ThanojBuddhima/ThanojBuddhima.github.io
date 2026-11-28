@@ -21,6 +21,12 @@ const experienceData: ExperienceItem[] = [
     location: 'Colombo, Western Province, Sri Lanka',
     description: 'Tech Co-founder | Engineering & IT collaborative building award-winning solutions and winners in competitive hackathons.',
   },
+  {
+    id: 'ieee-pes-webmaster',
+    role: 'Webmaster',
+    company: 'IEEE PES Student Branch Chapter, University of Moratuwa',
+    period: 'Nov 2026 - Present',
+  },
 
   {
     id: 'math-society',
